@@ -1,7 +1,7 @@
 Welcome to the Informational-Base wiki!
-# Студенческая База Знаний
+# CQU International Student Informational Base
 
-## Разделы
+## Pages
 
 - [[Учебный-процесс]] - лекции, лабы, методички
 - [[Расписание]] - расписание пар и дедлайны
@@ -10,4 +10,4 @@ Welcome to the Informational-Base wiki!
 
 ---
 
-*Последнее обновление: {{Дата}}*
+*Последнее обновление: {{2025.10.24}}*
